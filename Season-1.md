@@ -1,6 +1,4 @@
-# Season 1
-
-#### Season 1 began on **10/04/2020 07:43 P.M**
+### Season 1 began on **10/04/2020 07:43 P.M**
 
 #### Such currently includes that which is of 
 * Python 

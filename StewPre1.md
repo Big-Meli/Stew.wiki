@@ -1,4 +1,4 @@
-#(OUTDATED) Please use the current build! [StewPre2]
+# (OUTDATED) Please use the current build! [StewPre2]
 ## The following is an early example of some stew code:
 ````yaml
 message "The one you are looking for is me"

@@ -18,5 +18,7 @@ An example of the config file!:
 Now let's take `.message as say` as an example and explain what each bit does
 * `.message`: This is the `.message` option, it is the keyword that is typed in your stew code for when you want the console to type something.
 * `as`: This is the part which allows us to set it to the value, without this part on a line which isn't commented or a whitespace, you won't be able to load the config file without an error!
-* `say`: This is what you want the stew code to check for. The 
+* `say`: This is what you want the stew code to check for when you write it in your own stew!
+* So we these all, we can make a 3-part description: The first argument is the option we are wanting to change, the second arguments specifies that what follows will be the value you wish to change it to, the last **argument is what the lias will be for when we type it in
+
 ### Built-in Variables

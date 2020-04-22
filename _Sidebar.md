@@ -2,4 +2,4 @@
 
 ## Stew Builds Docs
 * [Stew Pre1 - Docs](https://github.com/Big-Meli/Stew/wiki/StewPre1)
-* [Stew Pre2 - Docs](https://github.com/Big-Meli/Stew/wiki/StewPre2)
+* [Stew Pre2 - Docs](https://github.com/Big-Meli/Stew/wiki/%24_stewpre2)

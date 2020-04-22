@@ -1,6 +1,6 @@
 # StewPre2
 The stew current build!
-### Useful Fast Forwards: [The Config File](https://github.com/Big-Meli/Stew/wiki/StewPre2/_edit#the-config-file)
+### Useful Fast Forwards: [The Config File](https://github.com/Big-Meli/Stew/wiki/StewPre2/_edit#the-config-file), [Built-in Variables](https://github.com/Big-Meli/Stew/wiki/%24_stewpre2/_edit#built-in-variables)
 ***
 
 ### The Config File
@@ -15,4 +15,8 @@ An example of the config file!:
 .string as text
 ````
 
-Now let's talk about what this does..
+Now let's take `.message as say` as an example and explain what each bit does
+* `.message`: This is the `.message` option, it is the keyword that is typed in your stew code for when you want the console to type something.
+* `as`: This is the part which allows us to set it to the value, without this part on a line which isn't commented or a whitespace, you won't be able to load the config file without an error!
+* `say`: This is what you want the stew code to check for. The 
+### Built-in Variables

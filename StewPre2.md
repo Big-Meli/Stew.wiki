@@ -1,7 +1,6 @@
 # StewPre2
 The stew current build!
-***
-## Useful Fast Forwards: [The Config File](https://github.com/Big-Meli/Stew/wiki/StewPre2/_edit#the-config-file)
+### Useful Fast Forwards: [The Config File](https://github.com/Big-Meli/Stew/wiki/StewPre2/_edit#the-config-file)
 ***
 
 ### The Config File
